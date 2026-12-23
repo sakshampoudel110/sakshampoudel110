@@ -50,7 +50,7 @@
 
 | Project | Description |
 |---|---|
-| 🌍 **LangSpark** | A language-learning mobile application designed to support language practice. |
+| 🌍 **LangSpot** | A language-learning mobile application designed to support language practice. |
 | 🚌 **SajiloYatra** | An intercity transport booking and management system. |
 | 🍽️ **Gokyo Restaurant Management System** | A system for restaurant reservations and management. |
 | 🤖 **Machine Learning Projects** | Classification and prediction projects using datasets. |
