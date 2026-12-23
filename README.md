@@ -1,28 +1,105 @@
-Hi, I'm Saksham Poudel 👋
-🎓 University student interested in Information Technology, software development, and problem-solving.
-I enjoy learning new technologies and building projects that help me improve my programming and development skills.
-👨‍💻 About Me
-🌱 Currently learning and improving my skills in software development.
-💻 Interested in web development, mobile applications, databases, and machine learning.
-📚 Exploring technologies through university coursework and personal projects.
-🤝 Open to learning, collaboration, and new opportunities.
-🛠️ Technologies & Tools
-These are some of the technologies I have worked with or am currently learning:
-Programming: Python, Java, JavaScript, SQL
-Web & App Development: React Native, Django, HTML, CSS
-Databases: MySQL, SQLite
-Tools: Git, GitHub, VS Code
-📌 Projects
-Here are some areas I have explored through coursework and development projects:
-LangSpark – A language-learning mobile application.
-SajiloYatra – An intercity transport booking and management system.
-Gokyo Restaurant Management System – A restaurant reservation and management system.
-Machine Learning Projects – Working with datasets for classification and prediction.
-> Visit my repositories to explore my work and learning progress.
-📈 GitHub Stats
-![Saksham's GitHub stats](https://github-readme-stats.vercel.app/api?username=sakshampoudel110&show_icons=true&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sakshampoudel110&layout=compact&hide_border=true)
-📫 Connect With Me
-GitHub: @sakshampoudel110
+
+
+\<div align="center">
+
+# 👋 Hey, I'm Saksham Poudel
+
+### 💻 IT Student | Aspiring Software Developer | Tech Enthusiast
+
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub!;Learning+%26+Building+Every+Day;Exploring+Software+Development;Turning+Ideas+Into+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=550\&lines=Welcome+to+my+GitHub!;Learning+%26+Building+Every+Day;Exploring+Software+Development;Turning+Ideas+Into+Projects)" />
+
+\<br/>
+
+\
+
+
+\</div>
+
 ---
-⭐ Thanks for visiting my profile! Feel free to explore my repositories.
+
+## 🚀 About Me
+
+- 🎓 University student passionate about Information Technology.
+- 💻 Interested in software and mobile application development.
+- 🌱 Always learning new programming languages and technologies.
+- 🧠 Enjoy solving problems and developing practical projects.
+- 🎯 Goal: Become a skilled software developer.
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+\<div align="center">
+
+### Programming Languages
+
+\<img src="[https://skillicons.dev/icons?i=python,java,js,html,css](https://skillicons.dev/icons?i=python,java,js,html,css)" />
+
+### Frameworks & Development
+
+\<img src="[https://skillicons.dev/icons?i=react,django](https://skillicons.dev/icons?i=react,django)" />
+
+### Database & Tools
+
+\<img src="[https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode](https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode)" />
+
+\</div>
+
+---
+
+## 📂 Featured Projects
+
+| Project              | Description                             | Technology           |
+| -------------------- | --------------------------------------- | -------------------- |
+| 🌐 LangSpark         | Language Learning Mobile Application    | React Native         |
+| 🚌 SajiloYatra       | Transport Booking and Management System | Database Development |
+| 🍽️ Gokyo Restaurant | Restaurant Management System            | Software Development |
+| 🤖 Machine Learning  | Classification and Prediction Projects  | Python               |
+
+---
+
+## 📊 GitHub Statistics
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=sakshampoudel110&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=sakshampoudel110\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sakshampoudel110&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sakshampoudel110\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\<br/>
+
+\<img width="90%" src="[https://github-readme-streak-stats.herokuapp.com/?user=sakshampoudel110&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=sakshampoudel110\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+\<div align="center">
+
+\<img src="[https://github-profile-trophy.vercel.app/?username=sakshampoudel110&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=sakshampoudel110\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" />
+
+\</div>
+
+---
+
+## 🌐 Connect With Me
+
+\<div align="center">
+
+\<a href="[https://github.com/sakshampoudel110](https://github.com/sakshampoudel110)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+
+\</div>
+
+---
+
+\<div align="center">
+
+### 💡 "Code. Learn. Build. Repeat."
+
+⭐ Thanks for visiting my profile!
+
+**Happy Coding! 🚀**
+
+\</div>
